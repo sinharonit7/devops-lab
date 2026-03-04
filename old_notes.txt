@@ -1,0 +1,5 @@
+Linux is awesome 
+I love bash 
+Linux is fast 
+Shell scripting is fun 
+Linux is open-source
